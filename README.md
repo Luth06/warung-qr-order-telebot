@@ -1,4 +1,4 @@
-# warung-qr-order-telebot  Web Pemesanan QR + Bot Telegram
+# warung qr order telebot  Web Pemesanan QR + Bot Telegram
 
 Aplikasi pemesanan menu berbasis QR Code untuk warung makan (Dine-in & Take Away) yang terhubung langsung ke **Bot Telegram** sebagai pusat operasional pemilik warung.
 
